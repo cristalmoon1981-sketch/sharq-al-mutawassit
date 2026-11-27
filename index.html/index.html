@@ -1,0 +1,1306 @@
+```html
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>شرق المتوسط للترميم والتشطيبات والصيانة العامة | Sharq Al-Mutawassit</title>
+    <meta name="description" content="شركة شرق المتوسط المتخصصة في ترميم الشقق والمكاتب، التشطيبات والديكورات الداخلية، والصيانة العامة والتأسيسات بأعلى مستويات الجودة والضمان.">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: {
+                            100: '#FAF4E1',
+                            300: '#E6CB78',
+                            400: '#D9B44A',
+                            500: '#C5A059',
+                            600: '#B0883A',
+                            700: '#8C6B25',
+                        },
+                        dark: {
+                            950: '#0B0F17',
+                            900: '#111827',
+                            800: '#1F293D',
+                            700: '#2A364F'
+                        }
+                    },
+                    fontFamily: {
+                        cairo: ['Cairo', 'sans-serif'],
+                        amiri: ['Amiri', 'serif']
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        body {
+            font-family: 'Cairo', sans-serif;
+            background-color: #0B0F17;
+            color: #F3F4F6;
+            overflow-x: hidden;
+        }
+
+        /* Gold Gradient Text & Borders */
+        .text-gold-gradient {
+            background: linear-[#B0883A] linear-gradient(135deg, #FFF3C4 0%, #D9B44A 50%, #B0883A 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .border-gold-gradient {
+            border-image: linear-gradient(135deg, #D9B44A, #8C6B25) 1;
+        }
+
+        .gold-glow {
+            box-shadow: 0 0 25px rgba(217, 180, 74, 0.15);
+        }
+
+        .gold-glow-hover:hover {
+            box-shadow: 0 0 30px rgba(217, 180, 74, 0.3);
+            border-color: rgba(217, 180, 74, 0.6);
+        }
+
+        /* Before & After Interactive Slider */
+        .ba-container {
+            position: relative;
+            overflow: hidden;
+            user-select: none;
+        }
+        .ba-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            width: 50%;
+            overflow: hidden;
+            border-left: 3px solid #D9B44A;
+        }
+        .ba-slider {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background-color: #D9B44A;
+            color: #0B0F17;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: ew-resize;
+            box-shadow: 0 0 15px rgba(0,0,0,0.5);
+            z-index: 20;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0B0F17;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #2A364F;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #C5A059;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-gold-500 selection:text-dark-950">
+
+    <!-- Top Info Bar -->
+    <div class="bg-dark-900 border-b border-white/5 text-xs text-gray-400 py-2.5 px-4 hidden md:block">
+        <div class="max-w-7xl mx-mx auto flex justify-between items-center">
+            <div class="flex items-center space-x-6 space-x-reverse">
+                <span class="flex items-center gap-2">
+                    <i class="fa-solid fa-phone text-gold-400"></i>
+                    <a href="tel:+9610000000" class="hover:text-gold-400 transition">+961 03 000 000 / +966 50 000 0000</a>
+                </span>
+                <span class="flex items-center gap-2">
+                    <i class="fa-solid fa-envelope text-gold-400"></i>
+                    <a href="mailto:info@sharq-mutawassit.com" class="hover:text-gold-400 transition">info@sharq-mutawassit.com</a>
+                </span>
+                <span class="flex items-center gap-2">
+                    <i class="fa-solid fa-clock text-gold-400"></i>
+                    <span>الأحد - الخميس: 8:00 صباحاً - 6:00 مساءً</span>
+                </span>
+            </div>
+            <div class="flex items-center space-x-4 space-x-reverse">
+                <span class="text-gold-400 font-semibold"><i class="fa-solid fa-shield-halved ml-1"></i> ضمان حقيقي شامل على جميع أعمال الترميم والصيانة</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation Bar -->
+    <nav class="sticky top-0 z-50 bg-dark-950/85 backdrop-blur-md border-b border-white/10 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Brand Logo -->
+                <a href="#" class="flex items-center gap-3 group">
+                    <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-gold-400 to-gold-700 flex items-center justify-center text-dark-950 font-black text-xl shadow-lg shadow-gold-500/20 group-hover:scale-105 transition-transform duration-300">
+                        <i class="fa-solid fa-paint-roller text-2xl"></i>
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="text-xl md:text-2xl font-extrabold text-white tracking-wide font-cairo">شرق المتوسط</span>
+                        <span class="text-xs text-gold-400 tracking-widest font-semibold uppercase">للترميم والتشطيبات والصيانة العامة</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <div class="hidden lg:flex items-center space-x-8 space-x-reverse text-sm font-medium">
+                    <a href="#hero" class="text-white hover:text-gold-400 transition py-2 border-b-2 border-transparent hover:border-gold-400">الرئيسية</a>
+                    <a href="#about" class="text-gray-300 hover:text-gold-400 transition py-2 border-b-2 border-transparent hover:border-gold-400">عن الشركة</a>
+                    <a href="#services" class="text-gray-300 hover:text-gold-400 transition py-2 border-b-2 border-transparent hover:border-gold-400">خدماتنا التخصصية</a>
+                    <a href="#before-after" class="text-gray-300 hover:text-gold-400 transition py-2 border-b-2 border-transparent hover:border-gold-400">قبل وبعد</a>
+                    <a href="#gallery" class="text-gray-300 hover:text-gold-400 transition py-2 border-b-2 border-transparent hover:border-gold-400">معرض الأعمال</a>
+                    <a href="#calculator" class="text-gray-300 hover:text-gold-400 transition py-2 border-b-2 border-transparent hover:border-gold-400">حاسبة التكلفة</a>
+                    <a href="#faq" class="text-gray-300 hover:text-gold-400 transition py-2 border-b-2 border-transparent hover:border-gold-400">أسئلة شائعة</a>
+                </div>
+
+                <!-- Call to Action Button -->
+                <div class="hidden sm:flex items-center gap-3">
+                    <a href="#calculator" class="bg-gradient-to-r from-gold-500 to-gold-600 hover:from-gold-400 hover:to-gold-500 text-dark-950 font-bold px-5 py-2.5 rounded-xl shadow-lg shadow-gold-500/20 hover:shadow-gold-500/40 transition duration-300 text-sm flex items-center gap-2">
+                        <i class="fa-solid fa-calculator"></i>
+                        <span>احسب تكلفة ترميمك</span>
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <div class="lg:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-gray-300 hover:text-gold-400 focus:outline-none p-2 rounded-lg bg-dark-900 border border-white/10" aria-label="القائمة">
+                        <i class="fa-solid fa-bars text-xl" id="menu-icon"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Drawer Menu -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-dark-900/95 backdrop-blur-xl border-b border-white/10 px-4 pt-4 pb-6 space-y-3 transition-all">
+            <a href="#hero" class="mobile-link block px-4 py-2.5 rounded-lg text-white font-medium hover:bg-white/5 hover:text-gold-400">الرئيسية</a>
+            <a href="#about" class="mobile-link block px-4 py-2.5 rounded-lg text-gray-300 font-medium hover:bg-white/5 hover:text-gold-400">عن الشركة</a>
+            <a href="#services" class="mobile-link block px-4 py-2.5 rounded-lg text-gray-300 font-medium hover:bg-white/5 hover:text-gold-400">خدمات الترميم والتشطيب</a>
+            <a href="#before-after" class="mobile-link block px-4 py-2.5 rounded-lg text-gray-300 font-medium hover:bg-white/5 hover:text-gold-400">مقارنة قبل وبعد</a>
+            <a href="#gallery" class="mobile-link block px-4 py-2.5 rounded-lg text-gray-300 font-medium hover:bg-white/5 hover:text-gold-400">معرض الأعمال الحقيقية</a>
+            <a href="#calculator" class="mobile-link block px-4 py-2.5 rounded-lg text-gray-300 font-medium hover:bg-white/5 hover:text-gold-400">حاسبة التكلفة التقديرية</a>
+            <a href="#contact" class="mobile-link block px-4 py-2.5 rounded-lg text-gray-300 font-medium hover:bg-white/5 hover:text-gold-400">طلب معاينة موقعية</a>
+            <div class="pt-2">
+                <a href="#calculator" class="w-full text-center bg-gold-500 hover:bg-gold-400 text-dark-950 font-bold py-3 rounded-xl block">
+                    احسب تكلفة الترميم فوراً
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="relative min-h-[90vh] flex items-center justify-center py-20 overflow-hidden bg-dark-950">
+        <!-- Background Overlay Image -->
+        <div class="absolute inset-0 z-0 opacity-25 bg-cover bg-center bg-no-repeat" style="background-image: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1920&q=80'); filter: grayscale(30%);"></div>
+        <div class="absolute inset-0 bg-gradient-to-t from-dark-950 via-dark-950/80 to-transparent z-0"></div>
+        <div class="absolute inset-0 bg-radial-at-c from-gold-500/10 via-transparent to-transparent z-0"></div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <!-- Badge -->
+            <div class="inline-flex items-center gap-2 bg-dark-900/90 border border-gold-500/30 rounded-full px-4 py-2 mb-8 shadow-xl">
+                <span class="flex h-2.5 w-2.5 rounded-full bg-gold-400 animate-ping"></span>
+                <span class="text-xs md:text-sm text-gold-300 font-semibold">خبراء إعادة إحياء وتأهيل العقارات والشقق والمكاتب</span>
+            </div>
+
+            <!-- Main Heading -->
+            <h1 class="text-3xl sm:text-5xl lg:text-6xl font-black text-white leading-tight mb-6">
+                نحول مساحتك القديمة إلى <br class="hidden sm:inline">
+                <span class="text-gold-gradient font-amiri italic">تحفة معماريـة فاخـرة</span> بأعلى دقة
+            </h1>
+
+            <p class="text-gray-300 text-base sm:text-xl max-w-3xl mx-auto mb-10 font-normal leading-relaxed">
+                شركة **شرق المتوسط** متخصصة بالكامل في أعمال **ترميم الشقق والمباني القديمة، التشطيبات والديكورات الداخلية الحديثة، وتأسيس والصيانة العامة** للكهرباء والسباكة والعزل بأساليب هندسية مع ضمان خطي وتسليم في الوقت المحدد.
+            </p>
+
+            <!-- Buttons Grid -->
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mb-16">
+                <a href="https://wa.me/9610000000?text=مرحباً%20شركة%20شرق%20المتوسط،%20أود%20استشارة%20أو%20طلب%20معاينة%20الموقع%20لأعمال%20ترميم/تشطيب" target="_blank" class="w-full sm:w-auto bg-gradient-to-r from-emerald-600 to-emerald-500 hover:from-emerald-500 hover:to-emerald-400 text-white font-bold px-8 py-4 rounded-xl shadow-xl shadow-emerald-900/30 hover:shadow-emerald-500/40 transition duration-300 flex items-center justify-center gap-3 text-base">
+                    <i class="fa-brands fa-whatsapp text-2xl"></i>
+                    <span>طلب معاينة موقعية عبر الواتساب</span>
+                </a>
+
+                <a href="#calculator" class="w-full sm:w-auto bg-dark-900 hover:bg-dark-800 text-gold-400 font-bold px-8 py-4 rounded-xl border border-gold-500/30 hover:border-gold-500 transition duration-300 flex items-center justify-center gap-3 text-base">
+                    <i class="fa-solid fa-calculator"></i>
+                    <span>حساب تكلفة المشروع التقديرية</span>
+                </a>
+            </div>
+
+            <!-- Features Quick Strip -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-5xl mx-auto pt-8 border-t border-white/10 text-right">
+                <div class="bg-dark-900/60 p-4 rounded-xl border border-white/5 flex items-center gap-3">
+                    <i class="fa-solid fa-house-chimney-crack text-2xl text-gold-400"></i>
+                    <div>
+                        <h2 class="text-sm font-bold text-white">ترميم شامل</h2>
+                        <p class="text-xs text-gray-400">معالجة التصدعات والتشققات</p>
+                    </div>
+                </div>
+                <div class="bg-dark-900/60 p-4 rounded-xl border border-white/5 flex items-center gap-3">
+                    <i class="fa-solid fa-compass-drafting text-2xl text-gold-400"></i>
+                    <div>
+                        <h2 class="text-sm font-bold text-white">تشطيبات مودرن</h2>
+                        <p class="text-xs text-gray-400">جبس بورد ودهانات فاخرة</p>
+                    </div>
+                </div>
+                <div class="bg-dark-900/60 p-4 rounded-xl border border-white/5 flex items-center gap-3">
+                    <i class="fa-solid fa-faucet-drip text-2xl text-gold-400"></i>
+                    <div>
+                        <h2 class="text-sm font-bold text-white">سباكة وكهرباء</h2>
+                        <p class="text-xs text-gray-400">تأسيس وصيانة ومعالجة التسريبات</p>
+                    </div>
+                </div>
+                <div class="bg-dark-900/60 p-4 rounded-xl border border-white/5 flex items-center gap-3">
+                    <i class="fa-solid fa-shield-virus text-2xl text-gold-400"></i>
+                    <div>
+                        <h2 class="text-sm font-bold text-white">عزل مائي وحراري</h2>
+                        <p class="text-xs text-gray-400">للأسطح والخزانات والمطابخ</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Counter Section -->
+    <section class="py-12 bg-dark-900 border-y border-white/10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <div class="p-4">
+                    <div class="text-3xl sm:text-5xl font-black text-gold-400 mb-2 font-cairo counter" data-target="380">+0</div>
+                    <p class="text-sm sm:text-base text-gray-300 font-medium">شقة ومكتب تم ترميمهم بالكامل</p>
+                </div>
+                <div class="p-4">
+                    <div class="text-3xl sm:text-5xl font-black text-gold-400 mb-2 font-cairo counter" data-target="15">+0</div>
+                    <p class="text-sm sm:text-base text-gray-300 font-medium">عاماً من الخبرة الميدانية</p>
+                </div>
+                <div class="p-4">
+                    <div class="text-3xl sm:text-5xl font-black text-gold-400 mb-2 font-cairo counter" data-target="45">+0</div>
+                    <p class="text-sm sm:text-base text-gray-300 font-medium">مهندس وفني متخصص متفرغ</p>
+                </div>
+                <div class="p-4">
+                    <div class="text-3xl sm:text-5xl font-black text-gold-400 mb-2 font-cairo counter" data-target="100">%0</div>
+                    <p class="text-sm sm:text-base text-gray-300 font-medium">رضا العملاء والالتزام بالموعد</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="py-20 bg-dark-950 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                
+                <!-- Left Image Grid -->
+                <div class="relative">
+                    <div class="grid grid-cols-2 gap-4">
+                        <!-- Image 1 -->
+                        <!-- استبدل الرابط أدناه بصورتك الخاصة مثلاً images/about1.jpg -->
+                        <div class="rounded-2xl overflow-hidden border border-white/10 shadow-2xl h-64 md:h-80">
+                            <img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80" alt="أعمال ترميم وتجديد" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+                        </div>
+                        <!-- Image 2 -->
+                        <!-- استبدل الرابط أدناه بصورتك الخاصة مثلاً images/about2.jpg -->
+                        <div class="rounded-2xl overflow-hidden border border-gold-500/30 shadow-2xl h-64 md:h-80 mt-8">
+                            <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=800&q=80" alt="تشطيبات داخلية فاخرة" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+                        </div>
+                    </div>
+                    
+                    <!-- Floating Experience Badge -->
+                    <div class="absolute -bottom-6 -right-6 bg-gradient-to-r from-gold-500 to-gold-600 text-dark-950 p-6 rounded-2xl shadow-2xl font-bold hidden sm:block">
+                        <span class="block text-3xl font-black">100%</span>
+                        <span class="text-xs">جودة وإشراف مهندسين</span>
+                    </div>
+                </div>
+
+                <!-- Right Text Content -->
+                <div>
+                    <div class="inline-flex items-center gap-2 text-gold-400 font-semibold text-sm mb-3">
+                        <i class="fa-solid fa-screwdriver-wrench"></i>
+                        <span>عن شركة شرق المتوسط</span>
+                    </div>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-white mb-6 leading-snug">
+                        متخصصون في إعادة الحياة للعقارات القديمة والمساحات التجارية
+                    </h2>
+                    <p class="text-gray-300 leading-relaxed mb-6">
+                        تأسست **شركة شرق المتوسط للترميم والتشطيبات والصيانة العامة** لتكون الخيار الأول والأكثر موثوقية لكل من يمتلك شقة، مقراً تجارياً، أو مكتاباً بحاجة إلى إعادة تجديد وتأهيل شامل. نحن لا نقوم فقط بالتجميل الظاهري، بل نعالج البنية التحتية من سباكة وكهرباء وعزل لضمان استدامة المكان لسنوات طويلة.
+                    </p>
+
+                    <div class="space-y-4 mb-8">
+                        <div class="flex items-start gap-3 bg-dark-900/80 p-4 rounded-xl border border-white/5">
+                            <i class="fa-solid fa-circle-check text-gold-400 text-xl mt-1"></i>
+                            <div>
+                                <h3 class="font-bold text-white text-base">دقة ومخططات تنفيذية قبل البدء</h3>
+                                <p class="text-xs text-gray-400">نقوم بفحص المكان بدقة واكتشاف التسريبات والتصدعات ووضع جدول زمني واضح وميزانية محددة دون تكاليف خفية.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-3 bg-dark-900/80 p-4 rounded-xl border border-white/5">
+                            <i class="fa-solid fa-circle-check text-gold-400 text-xl mt-1"></i>
+                            <div>
+                                <h3 class="font-bold text-white text-base">عقود رسمية وضمان كتابي</h3>
+                                <p class="text-xs text-gray-400">نمنح عملاءنا ضماناً كافياً على أعمال العزل والسباكة والكهرباء والدهانات لراحة بال تامة.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-3 bg-dark-900/80 p-4 rounded-xl border border-white/5">
+                            <i class="fa-solid fa-circle-check text-gold-400 text-xl mt-1"></i>
+                            <div>
+                                <h3 class="font-bold text-white text-base">تسليم مفتاح بدون عناء</h3>
+                                <p class="text-xs text-gray-400">نتولى الشراء، التنفيذ، والتنظيف بعد الانتهاء لتتسلم عقارك جاهزاً بالكامل للسكن أو العمل.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="#contact" class="inline-flex items-center gap-3 bg-gold-500 hover:bg-gold-400 text-dark-950 font-bold px-7 py-3.5 rounded-xl shadow-lg transition duration-300">
+                        <span>احجز موعد معاينة موقعية</span>
+                        <i class="fa-solid fa-arrow-left"></i>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section with Interactive Tabs -->
+    <section id="services" class="py-20 bg-dark-900 border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="text-gold-400 text-sm font-semibold uppercase tracking-wider">تخصصاتنا الفلية</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-2 mb-4">خدمات الترميم والتشطيب والتأسيس</h2>
+                <p class="text-gray-400">اختر القسم لمشاهدة تفاصيل الخدمات التخصصية التي نقدمها بأعلى معايير الحرفية</p>
+            </div>
+
+            <!-- Tab Buttons -->
+            <div class="flex justify-center mb-10 overflow-x-auto pb-2">
+                <div class="bg-dark-950 p-1.5 rounded-2xl border border-white/10 flex gap-2">
+                    <button onclick="switchTab('renovation')" id="tab-renovation" class="service-tab-btn active bg-gold-500 text-dark-950 font-bold px-6 py-3 rounded-xl transition duration-300 text-sm flex items-center gap-2">
+                        <i class="fa-solid fa-hammer"></i>
+                        <span>1. الترميم والتجديد الشامل</span>
+                    </button>
+                    <button onclick="switchTab('finishing')" id="tab-finishing" class="service-tab-btn text-gray-300 hover:text-white font-bold px-6 py-3 rounded-xl transition duration-300 text-sm flex items-center gap-2">
+                        <i class="fa-solid fa-paint-roller"></i>
+                        <span>2. التشطيبات والديكور الداخلي</span>
+                    </button>
+                    <button onclick="switchTab('maintenance')" id="tab-maintenance" class="service-tab-btn text-gray-300 hover:text-white font-bold px-6 py-3 rounded-xl transition duration-300 text-sm flex items-center gap-2">
+                        <i class="fa-solid fa-wrench"></i>
+                        <span>3. الصيانة العامة والتأسيسات</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- TAB 1: الترميم والتجديد الشامل -->
+            <div id="content-renovation" class="tab-content">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Service Card 1 -->
+                    <div class="bg-dark-950 rounded-2xl p-6 border border-white/10 hover:border-gold-500/50 transition duration-300 gold-glow-hover flex flex-col justify-between">
+                        <div>
+                            <div class="w-14 h-14 rounded-xl bg-gold-500/10 border border-gold-500/30 text-gold-400 flex items-center justify-center text-2xl mb-6">
+                                <i class="fa-solid fa-house-chimney-crack"></i>
+                            </div>
+                            <h3 class="text-xl font-bold text-white mb-3">ترميم الشقق والمنازل القديمة</h3>
+                            <p class="text-gray-400 text-sm leading-relaxed mb-6">
+                                معالجة التصدعات والشروخ الخرسانية، استبدال التمديدات المتهالكة، إعادة توزيع المساحات الداخلية، ورفع كفاءة العقار.
+                            </p>
+                            <ul class="text-xs text-gray-300 space-y-2 mb-6">
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-gold-400"></i> معالجة رطوبة الجدران والأسقف</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-gold-400"></i> هدم جدران وإعادة القواطع</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-gold-400"></i> تدعيم الأعمدة والشرفات</li>
+                            </ul>
+                        </div>
+                        <a href="#contact" onclick="selectServiceInForm('ترميم شقة سكنية')" class="w-full text-center bg-dark-900 hover:bg-gold-500 hover:text-dark-950 text-gold-400 border border-gold-500/30 font-bold py-2.5 rounded-xl transition duration-300 text-sm">
+                            طلب الخدمة الآن
+                        </a>
+                    </div>
+
+                    <!-- Service Card 2 -->
+                    <div class="bg-dark-950 rounded-2xl p-6 border border-white/10 hover:border-gold-500/50 transition duration-300 gold-glow-hover flex flex-col justify-between">
+                        <div>
+                            <div class="w-14 h-14 rounded-xl bg-gold-500/10 border border-gold-500/30 text-gold-400 flex items-center justify-center text-2xl mb-6">
+                                <i class="fa-solid fa-building-user"></i>
+                            </div>
+                            <h3 class="text-xl font-bold text-white mb-3">تجديد المكاتب والشركات</h3>
+                            <p class="text-gray-400 text-sm leading-relaxed mb-6">
+                                تحديث المقرات التجارية والمكاتب لتناسب الهوية العصرية وتوفير بيئة عمل مريحة وممتازة للموظفين والعملاء.
+                            </p>
+                            <ul class="text-xs text-gray-300 space-y-2 mb-6">
+                                <li class="flex items-center gap-2"><li class="flex items-center gap-2"><i class="fa-solid fa-check text-gold-400"></i> تركيب قواطع زجاجية وجبسية</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-gold-400"></i> تنظيم شبكات شبكات الشبكات والكهرباء</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-gold-400"></i> تحديث الإضاءة والأسقف المستعارة</li>
+                            </ul>
+                        </div>
+                        <a href="#contact" onclick="selectServiceInForm('تجديد مكاتب ومقرات')" class="w-full text-center bg-dark-900 hover:bg-gold-500 hover:text-dark-950 text-gold-400 border border-gold-500/30 font-bold py-2.5 rounded-xl transition duration-300 text-sm">
+                            طلب الخدمة الآن
+                        </a>
+                    </div>
+
+                    <!-- Service Card 3 -->
+                    <div class="bg-dark-950 rounded-2xl p-6 border border-white/10 hover:border-gold-500/50 transition duration-300 gold-glow-hover flex flex-col justify-between">
+                        <div>
+                            <div class="w-14 h-14 rounded-xl bg-gold-500/10 border border-gold-500/30 text-gold-400 flex items-center justify-center text-2xl mb-6">
+                                <i class="fa-solid fa-store"></i>
+                            </div>
+                            <h3 class="text-xl font-bold text-white mb-3">تأهيل المحلات والمطاعم</h3>
+                            <p class="text-gray-400 text-sm leading-relaxed mb-6">
+                                تجديد شامل للواجهات والأرضيات والتأثيث المباشر للمتطلبات التجارية والتشغيلية وفق المعايير.
+                            </p>
+                            <ul class="text-xs text-gray-300 space-y-2 mb-6">
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-gold-400"></i> معالجة أرضيات السيراميك والرخام</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-gold-400"></i> عزل وتأهيل المطابخ والتمديدات</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-gold-400"></i> تنفيذ الديكورات الخارجية والواجهات</li>
+                            </ul>
+                        </div>
+                        <a href="#contact" onclick="selectServiceInForm('تأهيل محلات ومطاعم')" class="w-full text-center bg-dark-900 hover:bg-gold-500 hover:text-dark-950 text-gold-400 border border-gold-500/30 font-bold py-2.5 rounded-xl transition duration-300 text-sm">
+                            طلب الخدمة الآن
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TAB 2: التشطيبات والديكور الداخلي -->
+            <div id="content-finishing" class="tab-content hidden">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Service Card 1 -->
+                    <div class="bg-dark-950 rounded-2xl p-6 border border-white/10 hover:border-gold-500/50 transition duration-300 gold-glow-hover flex flex-col justify-between">
+                        <div>
+                            <div class="w-14 h-14 rounded-xl bg-gold-500/10 border border-gold-500/30 text-gold-400 flex items-center justify-center text-2xl mb-6">
+                                <i class="fa-solid fa-border-all"></i>
+                            </div>
+                            <h3 class="text-xl font-bold text-white mb-3">الجبس بورد والأسقف المستعارة</h3>
+                            <p class="text-gray-400 text-sm leading-relaxed mb-6">
+                                تصميم وتنفيذ أحدث أسقف الجبس بورد، الإضاءات المخفية، بيت النور، والشاشات الجدارية المودرن.
+                            </p>
+                            <ul class="text-xs text-gray-300 space-y-2 mb-6">
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-gold-400"></i> أسقف مودرن وكلاسيك</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-gold-400"></i> مكتبات وشاشات جدارية</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-gold-400"></i> مقاوم للرطوبة للمطابخ والحمامات</li>
+                            </ul>
+                        </div>
+                        <a href="#contact" onclick="selectServiceInForm('ديكور وجبس بورد')" class="w-full text-center bg-dark-900 hover:bg-gold-500 hover:text-dark-950 text-gold-400 border border-gold-500/30 font-bold py-2.5 rounded-xl transition duration-300 text-sm">
+                            طلب الخدمة الآن
+                        </a>
+                    </div>
+
+                    <!-- Service Card 2 -->
+                    <div class="bg-dark-950 rounded-2xl p-6 border border-white/10 hover:border-gold-500/50 transition duration-300 gold-glow-hover flex flex-col justify-between">
+                        <div>
+                            <div class="w-14 h-14 rounded-xl bg-gold-500/10 border border-gold-500/30 text-gold-400 flex items-center justify-center text-2xl mb-6">
+                                <i class="fa-solid fa-layer-group"></i>
+                            </div>
+                            <h3 class="text-xl font-bold text-white mb-3">تركيب البورسلان والرخام والباركيه</h3>
+                            <p class="text-gray-400 text-sm leading-relaxed mb-6">
+                                تركيب بلاط البورسلان الكبير، جلي وترميم الرخام الطبيعي، وتوريد وتركيب خشب الباركيه المقاوم للماء.
+                            </p>
+                            <ul class="text-xs text-gray-300 space-y-2 mb-6">
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-gold-400"></i> قص بالليزر وتسوية دقيقة</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-gold-400"></i> جلي وتلميع الرخام القديم</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-gold-400"></i> باركيه ألماني وسبانيش</li>
+                            </ul>
+                        </div>
+                        <a href="#contact" onclick="selectServiceInForm('أرضيات وبورسلان ورخام')" class="w-full text-center bg-dark-900 hover:bg-gold-500 hover:text-dark-950 text-gold-400 border border-gold-500/30 font-bold py-2.5 rounded-xl transition duration-300 text-sm">
+                            طلب الخدمة الآن
+                        </a>
+                    </div>
+
+                    <!-- Service Card 3 -->
+                    <div class="bg-dark-950 rounded-2xl p-6 border border-white/10 hover:border-gold-500/50 transition duration-300 gold-glow-hover flex flex-col justify-between">
+                        <div>
+                            <div class="w-14 h-14 rounded-xl bg-gold-500/10 border border-gold-500/30 text-gold-400 flex items-center justify-center text-2xl mb-6">
+                                <i class="fa-solid fa-brush"></i>
+                            </div>
+                            <h3 class="text-xl font-bold text-white mb-3">الدهانات الحديثة والديكورية</h3>
+                            <p class="text-gray-400 text-sm leading-relaxed mb-6">
+                                أصباغ وديكورات جدارية، بديل الرخام، بديل الخشب، دهانات الجوتون الإيطالية والبدائل المعاصرة.
+                            </p>
+                            <ul class="text-xs text-gray-300 space-y-2 mb-6">
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-gold-400"></i> دهانات بدون رائحة قابلة للغسيل</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-gold-400"></i> بديل رخام وبديل خشب PVC</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-gold-400"></i> معالجة تقشير دهانات القديمة</li>
+                            </ul>
+                        </div>
+                        <a href="#contact" onclick="selectServiceInForm('أعمال دهان وديكور جداري')" class="w-full text-center bg-dark-900 hover:bg-gold-500 hover:text-dark-950 text-gold-400 border border-gold-500/30 font-bold py-2.5 rounded-xl transition duration-300 text-sm">
+                            طلب الخدمة الآن
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TAB 3: الصيانة العامة والتأسيسات -->
+            <div id="content-maintenance" class="tab-content hidden">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <!-- Service Card 1 -->
+                    <div class="bg-dark-950 rounded-2xl p-6 border border-white/10 hover:border-gold-500/50 transition duration-300 gold-glow-hover flex flex-col justify-between">
+                        <div>
+                            <div class="w-14 h-14 rounded-xl bg-gold-500/10 border border-gold-500/30 text-gold-400 flex items-center justify-center text-2xl mb-6">
+                                <i class="fa-solid fa-bolt"></i>
+                            </div>
+                            <h3 class="text-xl font-bold text-white mb-3">تأسيس وصيانة الكهرباء والإنارة</h3>
+                            <p class="text-gray-400 text-sm leading-relaxed mb-6">
+                                إعادة توزيع النقاط الكهربائية، تجديد الطبلونات، تركيب السبوت لايت والإنارة الذكية وفق معايير السلامة.
+                            </p>
+                            <ul class="text-xs text-gray-300 space-y-2 mb-6">
+                                <li class="flex items-center gap-2"><li class="flex items-center gap-2"><i class="fa-solid fa-check text-gold-400"></i> استبدال الأسلاك القديمة بالكامل</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-gold-400"></i> تركيب أنظمة إنارة خافتة وذكية</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-gold-400"></i> فحص الأحمال والقواطع الكهربائية</li>
+                            </ul>
+                        </div>
+                        <a href="#contact" onclick="selectServiceInForm('كهرباء وإنارة')" class="w-full text-center bg-dark-900 hover:bg-gold-500 hover:text-dark-950 text-gold-400 border border-gold-500/30 font-bold py-2.5 rounded-xl transition duration-300 text-sm">
+                            طلب الخدمة الآن
+                        </a>
+                    </div>
+
+                    <!-- Service Card 2 -->
+                    <div class="bg-dark-950 rounded-2xl p-6 border border-white/10 hover:border-gold-500/50 transition duration-300 gold-glow-hover flex flex-col justify-between">
+                        <div>
+                            <div class="w-14 h-14 rounded-xl bg-gold-500/10 border border-gold-500/30 text-gold-400 flex items-center justify-center text-2xl mb-6">
+                                <i class="fa-solid fa-droplet"></i>
+                            </div>
+                            <h3 class="text-xl font-bold text-white mb-3">السباكة والتأسيسات الصحية</h3>
+                            <p class="text-gray-400 text-sm leading-relaxed mb-6">
+                                تغيير أنابيب التغذية والصرف، كشف وتسريب المياه بأجهزة حديثة، وتجديد الحمامات والمطابخ بالكامل.
+                            </p>
+                            <ul class="text-xs text-gray-300 space-y-2 mb-6">
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-gold-400"></i> تركيب أنابيب PPR الحرارية</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-gold-400"></i> كشف التسريبات بدون تكسير عشوائي</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-gold-400"></i> تركيب المغاسل والخلاطات المخفية</li>
+                            </ul>
+                        </div>
+                        <a href="#contact" onclick="selectServiceInForm('سباكة وتأهيل حمام')" class="w-full text-center bg-dark-900 hover:bg-gold-500 hover:text-dark-950 text-gold-400 border border-gold-500/30 font-bold py-2.5 rounded-xl transition duration-300 text-sm">
+                            طلب الخدمة الآن
+                        </a>
+                    </div>
+
+                    <!-- Service Card 3 -->
+                    <div class="bg-dark-950 rounded-2xl p-6 border border-white/10 hover:border-gold-500/50 transition duration-300 gold-glow-hover flex flex-col justify-between">
+                        <div>
+                            <div class="w-14 h-14 rounded-xl bg-gold-500/10 border border-gold-500/30 text-gold-400 flex items-center justify-center text-2xl mb-6">
+                                <i class="fa-solid fa-shield-halved"></i>
+                            </div>
+                            <h3 class="text-xl font-bold text-white mb-3">العزل المائي والحراري والألمنيوم</h3>
+                            <p class="text-gray-400 text-sm leading-relaxed mb-6">
+                                عزل الأسطح والحمامات بأجود مواد العزل، وتجديد شبابيك وأبواب الألمنيوم والدبل جلاس لمنع الصوت والحرارة.
+                            </p>
+                            <ul class="text-xs text-gray-300 space-y-2 mb-6">
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-gold-400"></i> عزل مائي بالرولات والسائل المارين</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-gold-400"></i> معالجة تسريبات الشرفات والأسطح</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-check text-gold-400"></i> صيانة وتركيب شبابيك الألمنيوم</li>
+                            </ul>
+                        </div>
+                        <a href="#contact" onclick="selectServiceInForm('عزل وصيانة ألمنيوم')" class="w-full text-center bg-dark-900 hover:bg-gold-500 hover:text-dark-950 text-gold-400 border border-gold-500/30 font-bold py-2.5 rounded-xl transition duration-300 text-sm">
+                            طلب الخدمة الآن
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Interactive Before & After Section -->
+    <section id="before-after" class="py-20 bg-dark-950 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="text-gold-400 text-sm font-semibold uppercase tracking-wider">شاهد الفرق بنفسك</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-2 mb-4">تحول مذهل قبل وبعد الترميم</h2>
+                <p class="text-gray-400">اسحب الشريط التفاعلي لمشاهدة كيف نحول المساحات القديمة إلى شقق حديثة وفاخرة</p>
+            </div>
+
+            <!-- Before / After Slider Box -->
+            <div class="max-w-4xl mx-auto rounded-2xl overflow-hidden shadow-2xl border border-gold-500/30 ba-container h-[350px] sm:h-[500px]" id="ba-box">
+                <!-- After Image (Background) -->
+                <!-- استبدل رابط بعد الترميم بصورتك الخاصة مثل images/after1.jpg -->
+                <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=80" alt="بعد الترميم" class="absolute inset-0 w-full h-full object-cover">
+                <span class="absolute top-4 left-4 bg-emerald-600/90 text-white text-xs font-bold px-3 py-1.5 rounded-lg backdrop-blur-md z-10">بعد الترميم والتشطيب</span>
+
+                <!-- Before Image (Overlay) -->
+                <!-- استبدل رابط قبل الترميم بصورتك الخاصة مثل images/before1.jpg -->
+                <div class="ba-overlay" id="ba-overlay">
+                    <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1400&q=80" alt="قبل الترميم" class="absolute inset-0 max-w-none h-full object-cover" id="ba-before-img">
+                    <span class="absolute top-4 right-4 bg-red-800/90 text-white text-xs font-bold px-3 py-1.5 rounded-lg backdrop-blur-md">قبل الترميم</span>
+                </div>
+
+                <!-- Slider Handle -->
+                <div class="ba-slider" id="ba-slider">
+                    <i class="fa-solid fa-arrows-left-right text-dark-950 font-bold text-sm"></i>
+                </div>
+            </div>
+            
+            <p class="text-center text-xs text-gray-500 mt-4"><i class="fa-solid fa-hand-pointer ml-1"></i> اضغط مع السحب يميناً ويساراً لمقارنة التفاصيل</p>
+        </div>
+    </section>
+
+    <!-- Portfolio Gallery Section with Filters -->
+    <section id="gallery" class="py-20 bg-dark-900 border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12">
+                <div>
+                    <span class="text-gold-400 text-sm font-semibold uppercase tracking-wider">سجل إنجازاتنا الحقيقية</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-2">معرض أعمال الترميم والتشطيبات</h2>
+                </div>
+
+                <!-- Filter Buttons -->
+                <div class="flex flex-wrap gap-2 mt-6 md:mt-0">
+                    <button onclick="filterGallery('all')" class="gallery-filter-btn active bg-gold-500 text-dark-950 font-bold px-4 py-2 rounded-xl text-xs transition duration-300">الكل</button>
+                    <button onclick="filterGallery('apartments')" class="gallery-filter-btn bg-dark-950 text-gray-300 hover:text-white font-bold px-4 py-2 rounded-xl text-xs transition duration-300 border border-white/10">ترميم شقق</button>
+                    <button onclick="filterGallery('finishing')" class="gallery-filter-btn bg-dark-950 text-gray-300 hover:text-white font-bold px-4 py-2 rounded-xl text-xs transition duration-300 border border-white/10">تشطيبات وديكور</button>
+                    <button onclick="filterGallery('maintenance')" class="gallery-filter-btn bg-dark-950 text-gray-300 hover:text-white font-bold px-4 py-2 rounded-xl text-xs transition duration-300 border border-white/10">صيانة وتأسيسات</button>
+                </div>
+            </div>
+
+            <!-- Gallery Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                
+                <!-- Gallery Item 1 -->
+                <!-- استبدل رابط الصورة أدناه بصورتك الخاصة مثل images/work1.jpg -->
+                <div class="gallery-item apartments group relative rounded-2xl overflow-hidden border border-white/10 bg-dark-950 h-72">
+                    <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=80" alt="ترميم صالة كاملة" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-dark-950 via-dark-950/40 to-transparent opacity-80 group-hover:opacity-95 transition duration-300"></div>
+                    <div class="absolute bottom-0 inset-x-0 p-6">
+                        <span class="text-xs text-gold-400 font-semibold mb-1 block">ترميم شقة سكنية</span>
+                        <h3 class="text-lg font-bold text-white mb-1">إعادة تأهيل وترميم صالة ومجالس كاملة</h3>
+                        <p class="text-xs text-gray-400">تجديد الإضاءة، الأرضيات، والمعالجة التامة للتصدعات الجدارية.</p>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 2 -->
+                <!-- استبدل رابط الصورة أدناه بصورتك الخاصة مثل images/work2.jpg -->
+                <div class="gallery-item finishing group relative rounded-2xl overflow-hidden border border-white/10 bg-dark-950 h-72">
+                    <img src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=800&q=80" alt="تجديد مطبخ مودرن" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-dark-950 via-dark-950/40 to-transparent opacity-80 group-hover:opacity-95 transition duration-300"></div>
+                    <div class="absolute bottom-0 inset-x-0 p-6">
+                        <span class="text-xs text-gold-400 font-semibold mb-1 block">تشطيبات ومطابخ</span>
+                        <h3 class="text-lg font-bold text-white mb-1">تجديد مطبخ عصري وتأسيس سباكة</h3>
+                        <p class="text-xs text-gray-400">استبدال الرخام والأنابيب وتركيب إضاءات تحت الخزائن.</p>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 3 -->
+                <!-- استبدل رابط الصورة أدناه بصورتك الخاصة مثل images/work3.jpg -->
+                <div class="gallery-item maintenance group relative rounded-2xl overflow-hidden border border-white/10 bg-dark-950 h-72">
+                    <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=800&q=80" alt="تجديد حمام وعزل" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-dark-950 via-dark-950/40 to-transparent opacity-80 group-hover:opacity-95 transition duration-300"></div>
+                    <div class="absolute bottom-0 inset-x-0 p-6">
+                        <span class="text-xs text-gold-400 font-semibold mb-1 block">صيانة وعزل مائي</span>
+                        <h3 class="text-lg font-bold text-white mb-1">عزل وتجديد حمام بالكامل</h3>
+                        <p class="text-xs text-gray-400">عزل مائي طبقتين، مع تركيب سيراميك جدران وتأسيسات مدفونة.</p>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 4 -->
+                <!-- استبدل رابط الصورة أدناه بصورتك الخاصة مثل images/work4.jpg -->
+                <div class="gallery-item finishing group relative rounded-2xl overflow-hidden border border-white/10 bg-dark-950 h-72">
+                    <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=800&q=80" alt="جبس بورد وديكور" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-dark-950 via-dark-950/40 to-transparent opacity-80 group-hover:opacity-95 transition duration-300"></div>
+                    <div class="absolute bottom-0 inset-x-0 p-6">
+                        <span class="text-xs text-gold-400 font-semibold mb-1 block">تشطيبات وديكور</span>
+                        <h3 class="text-lg font-bold text-white mb-1">تركيب أسقف جبس بورد مع بيت نور</h3>
+                        <p class="text-xs text-gray-400">تصميم مودرن مع دهانات جوتون فاخرة لشقة مساحة 180m².</p>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 5 -->
+                <!-- استبدل رابط الصورة أدناه بصورتك الخاصة مثل images/work5.jpg -->
+                <div class="gallery-item apartments group relative rounded-2xl overflow-hidden border border-white/10 bg-dark-950 h-72">
+                    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=80" alt="ترميم مكتب تجاري" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-dark-950 via-dark-950/40 to-transparent opacity-80 group-hover:opacity-95 transition duration-300"></div>
+                    <div class="absolute bottom-0 inset-x-0 p-6">
+                        <span class="text-xs text-gold-400 font-semibold mb-1 block">ترميم تجاري</span>
+                        <h3 class="text-lg font-bold text-white mb-1">تجديد وترميم مقر شركة بالكامل</h3>
+                        <p class="text-xs text-gray-400">تقسيم زجاجي، أرضيات باركيه، وإعادة هيكلة الشبكات.</p>
+                    </div>
+                </div>
+
+                <!-- Gallery Item 6 -->
+                <!-- استبدل رابط الصورة أدناه بصورتك الخاصة مثل images/work6.jpg -->
+                <div class="gallery-item maintenance group relative rounded-2xl overflow-hidden border border-white/10 bg-dark-950 h-72">
+                    <img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=800&q=80" alt="تأسيس كهرباء وإنارة" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    <div class="absolute inset-0 bg-gradient-to-t from-dark-950 via-dark-950/40 to-transparent opacity-80 group-hover:opacity-95 transition duration-300"></div>
+                    <div class="absolute bottom-0 inset-x-0 p-6">
+                        <span class="text-xs text-gold-400 font-semibold mb-1 block">صيانة وتأسيس</span>
+                        <h3 class="text-lg font-bold text-white mb-1">تجديد لوحات الكهرباء والإنارة الذكية</h3>
+                        <p class="text-xs text-gray-400">فحص وتغيير كل القواطع والأسلاك لتتحمل التكييف والأجهزة.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Cost Estimator Calculator -->
+    <section id="calculator" class="py-20 bg-dark-950 relative overflow-hidden">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-gradient-to-b from-dark-900 to-dark-950 rounded-3xl p-6 sm:p-10 border border-gold-500/30 gold-glow relative">
+                
+                <div class="text-center max-w-2xl mx-auto mb-10">
+                    <span class="bg-gold-500/10 text-gold-400 text-xs font-bold px-3 py-1 rounded-full border border-gold-500/20">حاسبة تفاعلية فورية</span>
+                    <h2 class="text-2xl sm:text-4xl font-extrabold text-white mt-3 mb-2">احسب التكلفة التقديرية لترميم مشروعك</h2>
+                    <p class="text-gray-400 text-sm">حدد تفاصيل عقارك لتصلك ميزانية تقريبية ومدة التنفيذ فوراً</p>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+                    <!-- Calculator Inputs -->
+                    <div class="space-y-6">
+                        
+                        <!-- Input 1: Service Type -->
+                        <div>
+                            <label class="block text-sm font-bold text-white mb-2">نوع العمل المطلوب:</label>
+                            <select id="calc-service" onchange="calculateCost()" class="w-full bg-dark-950 border border-white/10 rounded-xl px-4 py-3 text-white focus:border-gold-500 focus:outline-none text-sm">
+                                <option value="full-renovation">ترميم وتجديد شقة بالكامل (شامل سباكة وكهرباء)</option>
+                                <option value="finishing-only">تشطيب وديكور داخلي (جبس بورد ودهانات ورخام)</option>
+                                <option value="bath-kitchen">تجديد مطبخ وحمام بالكامل (عزل وتبليط)</option>
+                                <option value="paint-maintenance">أعمال دهانات وعزل وصيانة عامة</option>
+                            </select>
+                        </div>
+
+                        <!-- Input 2: Area in SQM -->
+                        <div>
+                            <div class="flex justify-between items-center mb-2">
+                                <label class="text-sm font-bold text-white">المساحة التقديرية (متر مربع):</label>
+                                <span id="calc-area-val" class="text-gold-400 font-extrabold text-lg font-cairo">120 م²</span>
+                            </div>
+                            <input type="range" id="calc-area" min="30" max="400" value="120" step="5" oninput="calculateCost()" class="w-full accent-gold-500 bg-dark-950 h-2 rounded-lg cursor-pointer">
+                            <div class="flex justify-between text-xs text-gray-500 mt-1">
+                                <span>30 م²</span>
+                                <span>200 م²</span>
+                                <span>400 م²</span>
+                            </div>
+                        </div>
+
+                        <!-- Input 3: Material Quality Level -->
+                        <div>
+                            <label class="block text-sm font-bold text-white mb-2">مستوى التشطيب والمواد:</label>
+                            <div class="grid grid-cols-3 gap-2">
+                                <button type="button" onclick="setQuality('standard')" id="q-standard" class="quality-btn py-2.5 px-3 rounded-xl border border-white/10 text-xs font-bold text-gray-300 hover:border-gold-500 text-center">اقتصادي ممتازة</button>
+                                <button type="button" onclick="setQuality('super')" id="q-super" class="quality-btn active py-2.5 px-3 rounded-xl border border-gold-500 bg-gold-500 text-dark-950 font-bold text-xs text-center">سوبر لوكس</button>
+                                <button type="button" onclick="setQuality('royal')" id="q-royal" class="quality-btn py-2.5 px-3 rounded-xl border border-white/10 text-xs font-bold text-gray-300 hover:border-gold-500 text-center">ملكي VIP</button>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- Calculator Output Card -->
+                    <div class="bg-dark-950 rounded-2xl p-6 border border-white/10 text-center flex flex-col justify-between">
+                        <div>
+                            <span class="text-xs text-gray-400 block mb-1">التكلفة التقديرية التقريبية:</span>
+                            <div class="text-3xl sm:text-4xl font-black text-gold-400 mb-2 font-cairo" id="calc-result-price">$4,800 - $6,200</div>
+                            <p class="text-xs text-gray-400 mb-6">*السعر يتضمن التوريد والمواد واليد العاملة بضمان رسمي</p>
+
+                            <div class="grid grid-cols-2 gap-3 pt-4 border-t border-white/10 text-right mb-6">
+                                <div>
+                                    <span class="text-xs text-gray-400 block">المدة الزمنية المتوقعة:</span>
+                                    <span id="calc-result-time" class="text-sm font-bold text-white font-cairo">18 - 25 يوم عمل</span>
+                                </div>
+                                <div>
+                                    <span class="text-xs text-gray-400 block">الضمان الممنوح:</span>
+                                    <span class="text-sm font-bold text-gold-400">5 سنوات شاملة</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Direct Send to WhatsApp -->
+                        <button onclick="sendCalcToWhatsApp()" class="w-full bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-3.5 rounded-xl transition duration-300 flex items-center justify-center gap-2 text-sm shadow-lg">
+                            <i class="fa-brands fa-whatsapp text-xl"></i>
+                            <span>إرسال التقدير للمهندس عبر الواتساب</span>
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Work Process Section -->
+    <section class="py-20 bg-dark-900 border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-gold-400 text-sm font-semibold uppercase tracking-wider">خطوات سلسة ومنظمة</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-2">كيف نعمل في شركة شرق المتوسط؟</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-6 relative">
+                
+                <!-- Step 1 -->
+                <div class="bg-dark-950 p-6 rounded-2xl border border-white/10 relative">
+                    <div class="w-10 h-10 rounded-full bg-gold-500 text-dark-950 font-black flex items-center justify-center text-lg mb-4">1</div>
+                    <h3 class="text-lg font-bold text-white mb-2">المعاينة والرفع المساحي</h3>
+                    <p class="text-xs text-gray-400 leading-relaxed">يزورك مهندس مختص لفحص العقار، كشف التسريبات والتصدعات، وأخذ المقاسات الدقيقة مجاناً.</p>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="bg-dark-950 p-6 rounded-2xl border border-white/10 relative">
+                    <div class="w-10 h-10 rounded-full bg-gold-500 text-dark-950 font-black flex items-center justify-center text-lg mb-4">2</div>
+                    <h3 class="text-lg font-bold text-white mb-2">المخطط والميزانية</h3>
+                    <p class="text-xs text-gray-400 leading-relaxed">نقدم لك جدولاً بالخامات والأسعار المحددة بدقة بدون مفاجآت، مع تحديد تاريخ التسليم النهائي.</p>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="bg-dark-950 p-6 rounded-2xl border border-white/10 relative">
+                    <div class="w-10 h-10 rounded-full bg-gold-500 text-dark-950 font-black flex items-center justify-center text-lg mb-4">3</div>
+                    <h3 class="text-lg font-bold text-white mb-2">التنفيذ الميداني المباشر</h3>
+                    <p class="text-xs text-gray-400 leading-relaxed">يبدأ فريق الفنيين تحت إشراف مهندس موقع، مع إرسال صور وفيديوهات يومية لتقدم العمل.</p>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="bg-dark-950 p-6 rounded-2xl border border-white/10 relative">
+                    <div class="w-10 h-10 rounded-full bg-gold-500 text-dark-950 font-black flex items-center justify-center text-lg mb-4">4</div>
+                    <h3 class="text-lg font-bold text-white mb-2">التسليم والنظافة والضمان</h3>
+                    <p class="text-xs text-gray-400 leading-relaxed">تسليم العقار نظيفاً وجاهزاً للاستخدام الفوري مع تسليم العقد ووثيقة الضمان الرسمي.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Accordion Section -->
+    <section id="faq" class="py-20 bg-dark-950">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <span class="text-gold-400 text-sm font-semibold uppercase tracking-wider">إجابات شفافة</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-2">الأسئلة الأكثر شيوعاً حول الترميم</h2>
+            </div>
+
+            <div class="space-y-4">
+                
+                <!-- FAQ Item 1 -->
+                <div class="bg-dark-900 border border-white/10 rounded-2xl overflow-hidden">
+                    <button onclick="toggleFaq(this)" class="w-full text-right p-5 font-bold text-white flex justify-between items-center text-base hover:text-gold-400 transition">
+                        <span>هل تشمل أعمالكم صيانة السباكة والكهرباء القديمة بالكامل؟</span>
+                        <i class="fa-solid fa-chevron-down text-gold-400 transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-answer hidden px-5 pb-5 text-xs text-gray-300 leading-relaxed border-t border-white/5 pt-3">
+                        نعم بالتأكيد، نحن متخصصون في استبدال الشبكات المتهالكة القديمة بأنابيب حرارية معتمدة مع الضمان، وإعادة توزيع نقاط الكهربائية والإنارة بأعلى معايير السلامة.
+                    </div>
+                </div>
+
+                <!-- FAQ Item 2 -->
+                <div class="bg-dark-900 border border-white/10 rounded-2xl overflow-hidden">
+                    <button onclick="toggleFaq(this)" class="w-full text-right p-5 font-bold text-white flex justify-between items-center text-base hover:text-gold-400 transition">
+                        <span>كم تستغرق مدة ترميم وتجديد شقة كاملة عادةً؟</span>
+                        <i class="fa-solid fa-chevron-down text-gold-400 transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-answer hidden px-5 pb-5 text-xs text-gray-300 leading-relaxed border-t border-white/5 pt-3">
+                        تتراوح المدة حسب مساحة الشقة ونوع العمل المطلوب. الشقق متوسطة المساحة (120-180 م²) تتطلب عادةً بين 15 إلى 25 يوم عمل من تاريخ توقيع العقد.
+                    </div>
+                </div>
+
+                <!-- FAQ Item 3 -->
+                <div class="bg-dark-900 border border-white/10 rounded-2xl overflow-hidden">
+                    <button onclick="toggleFaq(this)" class="w-full text-right p-5 font-bold text-white flex justify-between items-center text-base hover:text-gold-400 transition">
+                        <span>هل تقدمون ضماناً كتابياً بعد انتهاء الترميم؟</span>
+                        <i class="fa-solid fa-chevron-down text-gold-400 transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-answer hidden px-5 pb-5 text-xs text-gray-300 leading-relaxed border-t border-white/5 pt-3">
+                        نعم، نمنح ضماناً رسمياً مكتوباً يمتد لـ 5 سنوات على أعمال العزل المائي والسباكة والكهرباء والدهانات.
+                    </div>
+                </div>
+
+                <!-- FAQ Item 4 -->
+                <div class="bg-dark-900 border border-white/10 rounded-2xl overflow-hidden">
+                    <button onclick="toggleFaq(this)" class="w-full text-right p-5 font-bold text-white flex justify-between items-center text-base hover:text-gold-400 transition">
+                        <span>هل يمكنني اختيار خامات المواد والدهانات بنفسي؟</span>
+                        <i class="fa-solid fa-chevron-down text-gold-400 transition-transform duration-300"></i>
+                    </button>
+                    <div class="faq-answer hidden px-5 pb-5 text-xs text-gray-300 leading-relaxed border-t border-white/5 pt-3">
+                        بالتأكيد، نوفر لك كتالوجات حديثة وعينات حقيقية للاختيار من بينها، كما يمكن للعميل شراء خاماته الخاصة وإسناد مصنعية العمل والإشراف الهندسي لشركتنا.
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Request Form Section -->
+    <section id="contact" class="py-20 bg-dark-900 border-t border-white/5 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                
+                <!-- Contact Info Box -->
+                <div>
+                    <span class="text-gold-400 text-sm font-semibold uppercase tracking-wider">تواصل مباشر</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-2 mb-6">اطلب معاينة موقعية لمشروعك الآن</h2>
+                    <p class="text-gray-300 leading-relaxed mb-8 text-sm">
+                        فريق المهندسين لدى شركة **شرق المتوسط** جاهز لإجابة كافة استفساراتكم وإرسال فني لمعاينة العقار وتقديم الاستشارة والميزانية المناسبة.
+                    </p>
+
+                    <div class="space-y-6">
+                        <div class="flex items-center gap-4 bg-dark-950 p-4 rounded-xl border border-white/5">
+                            <div class="w-12 h-12 rounded-xl bg-gold-500/10 text-gold-400 flex items-center justify-center text-xl">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xs text-gray-400">أرقام التواصل المباشر</h3>
+                                <p class="text-base font-bold text-white dir-ltr text-right">+961 03 000 000 / +966 50 000 0000</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center gap-4 bg-dark-950 p-4 rounded-xl border border-white/5">
+                            <div class="w-12 h-12 rounded-xl bg-gold-500/10 text-gold-400 flex items-center justify-center text-xl">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xs text-gray-400">البريد الإلكتروني الرسمى</h3>
+                                <p class="text-base font-bold text-white">info@sharq-mutawassit.com</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center gap-4 bg-dark-950 p-4 rounded-xl border border-white/5">
+                            <div class="w-12 h-12 rounded-xl bg-gold-500/10 text-gold-400 flex items-center justify-center text-xl">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xs text-gray-400">ساعات الاستجابة والمعاينة</h3>
+                                <p class="text-base font-bold text-white">معاينات يومية من 8:00 صباحاً حتى 6:00 مساءً</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Interactive Form -->
+                <div class="bg-dark-950 p-8 rounded-3xl border border-white/10 shadow-2xl">
+                    <form id="contact-form" onsubmit="handleFormSubmit(event)" class="space-y-4">
+                        <h3 class="text-xl font-bold text-white mb-4">نموذج طلب المعاينة</h3>
+                        
+                        <div>
+                            <label class="block text-xs font-bold text-gray-300 mb-1">الاسم الكامل:</label>
+                            <input type="text" id="form-name" required placeholder="أدخل اسمك الكريم" class="w-full bg-dark-900 border border-white/10 rounded-xl px-4 py-3 text-white text-sm focus:border-gold-500 focus:outline-none">
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-bold text-gray-300 mb-1">رقم الهاتف / الواتساب:</label>
+                            <input type="tel" id="form-phone" required placeholder="مثال: 009613000000" class="w-full bg-dark-900 border border-white/10 rounded-xl px-4 py-3 text-white text-sm focus:border-gold-500 focus:outline-none dir-ltr text-right">
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-bold text-gray-300 mb-1">نوع الخدمة المطلوب:</label>
+                            <select id="form-service" class="w-full bg-dark-900 border border-white/10 rounded-xl px-4 py-3 text-white text-sm focus:border-gold-500 focus:outline-none">
+                                <option value="ترميم شقة سكنية بالكامل">ترميم شقة سكنية بالكامل</option>
+                                <option value="تجديد مكاتب ومقرات تجارية">تجديد مكاتب ومقرات تجارية</option>
+                                <option value="تشطيبات وديكورات وجبس بورد">تشطيبات وديكورات وجبس بورد</option>
+                                <option value="أرضيات وبورسلان ورخام">أرضيات وبورسلان ورخام</option>
+                                <option value="تأسيسات سباكة وكهرباء">تأسيسات سباكة وكهرباء</option>
+                                <option value="عزل أسطح وحمامات وصيانة عامة">عزل أسطح وحمامات وصيانة عامة</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-bold text-gray-300 mb-1">تفاصيل وموقع العقار (اختياري):</label>
+                            <textarea id="form-notes" rows="3" placeholder="اذكر المنطقة ومساحة الشقة التقريبية وأي تفاصيل أخرى..." class="w-full bg-dark-900 border border-white/10 rounded-xl px-4 py-3 text-white text-sm focus:border-gold-500 focus:outline-none"></textarea>
+                        </div>
+
+                        <button type="submit" class="w-full bg-gold-500 hover:bg-gold-400 text-dark-950 font-extrabold py-3.5 rounded-xl transition duration-300 text-sm shadow-lg shadow-gold-500/20">
+                            إرسال الطلب وحجز موعد معاينة
+                        </button>
+                    </form>
+
+                    <!-- Success Message Box -->
+                    <div id="form-success" class="hidden bg-emerald-900/40 border border-emerald-500/50 p-4 rounded-xl text-center text-emerald-300 text-sm mt-4">
+                        <i class="fa-solid fa-circle-check text-xl mb-1 block"></i>
+                        تم استلام طلبكم بنجاح! سيتواصل معكم المهندس المختص خلال وقت قصير.
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="bg-dark-950 border-t border-white/10 py-12 text-gray-400 text-xs">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <div class="flex items-center gap-2 mb-4">
+                        <div class="w-8 h-8 rounded-lg bg-gold-500 text-dark-950 flex items-center justify-center font-black">
+                            <i class="fa-solid fa-paint-roller text-sm"></i>
+                        </div>
+                        <span class="text-base font-bold text-white">شرق المتوسط</span>
+                    </div>
+                    <p class="leading-relaxed text-gray-400">شركة متخصصة في أعمال الترميم والتجديد، التشطيبات والديكور الداخلي، وصيانة السباكة والكهرباء والعزل لجميع العقارات والمحلات التجارية.</p>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-bold mb-3 text-sm">خدماتنا التخصصية</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#services" class="hover:text-gold-400 transition">ترميم الشقق والمباني القديمة</a></li>
+                        <li><a href="#services" class="hover:text-gold-400 transition">تجديد المكاتب والمحلات التجارية</a></li>
+                        <li><a href="#services" class="hover:text-gold-400 transition">ديكورات جبس بورد وأسقف مستعارة</a></li>
+                        <li><a href="#services" class="hover:text-gold-400 transition">تركيب بورسلان ورخام وباركيه</a></li>
+                        <li><a href="#services" class="hover:text-gold-400 transition">عزل مائي وصيانة سباكة وكهرباء</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-bold mb-3 text-sm">روابط سريعة</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#about" class="hover:text-gold-400 transition">من نحن</a></li>
+                        <li><a href="#before-after" class="hover:text-gold-400 transition">تجارب قبل وبعد</a></li>
+                        <li><a href="#gallery" class="hover:text-gold-400 transition">معرض الأعمال</a></li>
+                        <li><a href="#calculator" class="hover:text-gold-400 transition">حاسبة التكلفة الفورية</a></li>
+                        <li><a href="#faq" class="hover:text-gold-400 transition">الأسئلة الشائعة</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-white font-bold mb-3 text-sm">التواصل المباشر</h4>
+                    <p class="mb-2">لبنان / المنطقة الشرقية والوسطى</p>
+                    <p class="mb-2 dir-ltr text-right">+961 03 000 000</p>
+                    <p class="mb-4">info@sharq-mutawassit.com</p>
+                    <div class="flex space-x-3 space-x-reverse">
+                        <a href="#" class="w-8 h-8 rounded-lg bg-dark-900 border border-white/10 flex items-center justify-center hover:text-gold-400 transition"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" class="w-8 h-8 rounded-lg bg-dark-900 border border-white/10 flex items-center justify-center hover:text-gold-400 transition"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="w-8 h-8 rounded-lg bg-dark-900 border border-white/10 flex items-center justify-center hover:text-gold-400 transition"><i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pt-8 border-t border-white/5 flex flex-col sm:flex-row justify-between items-center text-gray-500 text-xs">
+                <p>© 2026 شركة شرق المتوسط للترميم والتشطيبات والصيانة العامة. جميع الحقوق محفوظة.</p>
+                <p class="mt-2 sm:mt-0">جاهز للرفع والتفعيل المباشر على GitHub Pages</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/9610000000?text=مرحباً%20شركة%20شرق%20المتوسط،%20أود%20الاستفسار%20عن%20أعمال%20ترميم/تشطيب" target="_blank" class="fixed bottom-6 left-6 z-50 bg-emerald-500 hover:bg-emerald-400 text-white w-14 h-14 rounded-full flex items-center justify-center shadow-2xl transition duration-300 hover:scale-110">
+        <i class="fa-brands fa-whatsapp text-3xl"></i>
+        <span class="absolute -top-1 -right-1 bg-red-500 text-white text-[10px] font-bold w-5 h-5 rounded-full flex items-center justify-center animate-pulse">1</span>
+    </a>
+
+    <!-- JavaScript Interactions & Logic -->
+    <script>
+        // Mobile Navigation Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Interactive Services Tabs
+        function switchTab(tabId) {
+            document.querySelectorAll('.tab-content').forEach(c => c.classList.add('hidden'));
+            document.querySelectorAll('.service-tab-btn').forEach(b => {
+                b.classList.remove('bg-gold-500', 'text-dark-950');
+                b.classList.add('text-gray-300');
+            });
+
+            document.getElementById('content-' + tabId).classList.remove('hidden');
+            const activeBtn = document.getElementById('tab-' + tabId);
+            activeBtn.classList.add('bg-gold-500', 'text-dark-950');
+            activeBtn.classList.remove('text-gray-300');
+        }
+
+        // Gallery Filter System
+        function filterGallery(category) {
+            const items = document.querySelectorAll('.gallery-item');
+            const btns = document.querySelectorAll('.gallery-filter-btn');
+
+            btns.forEach(btn => {
+                btn.classList.remove('bg-gold-500', 'text-dark-950');
+                btn.classList.add('bg-dark-950', 'text-gray-300');
+            });
+
+            event.target.classList.add('bg-gold-500', 'text-dark-950');
+            event.target.classList.remove('bg-dark-950', 'text-gray-300');
+
+            items.forEach(item => {
+                if (category === 'all' || item.classList.contains(category)) {
+                    item.style.display = 'block';
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+        }
+
+        // Before & After Interactive Slider Logic
+        const baContainer = document.getElementById('ba-box');
+        const baOverlay = document.getElementById('ba-overlay');
+        const baSlider = document.getElementById('ba-slider');
+        const baBeforeImg = document.getElementById('ba-before-img');
+
+        function updateBAWidth() {
+            if(baContainer) {
+                baBeforeImg.style.width = baContainer.offsetWidth + 'px';
+            }
+        }
+        window.addEventListener('resize', updateBAWidth);
+        updateBAWidth();
+
+        let isSliding = false;
+
+        if (baSlider && baContainer) {
+            const handleMove = (e) => {
+                if (!isSliding) return;
+                const rect = baContainer.getBoundingClientRect();
+                let x = (e.touches ? e.touches[0].clientX : e.clientX) - rect.left;
+                if (x < 0) x = 0;
+                if (x > rect.width) x = rect.width;
+                const percent = (x / rect.width) * 100;
+                baOverlay.style.width = percent + '%';
+                baSlider.style.left = percent + '%';
+            };
+
+            baSlider.addEventListener('mousedown', () => isSliding = true);
+            window.addEventListener('mouseup', () => isSliding = false);
+            window.addEventListener('mousemove', handleMove);
+
+            baSlider.addEventListener('touchstart', () => isSliding = true);
+            window.addEventListener('touchend', () => isSliding = false);
+            window.addEventListener('touchmove', handleMove);
+        }
+
+        // Cost Calculator Logic
+        let currentQuality = 'super';
+        const qualityMultiplier = {
+            'standard': 0.8,
+            'super': 1.0,
+            'royal': 1.45
+        };
+
+        const serviceRates = {
+            'full-renovation': { base: 40, daysPer100m: 18 },
+            'finishing-only': { base: 28, daysPer100m: 12 },
+            'bath-kitchen': { base: 55, daysPer100m: 10 },
+            'paint-maintenance': { base: 15, daysPer100m: 6 }
+        };
+
+        function setQuality(level) {
+            currentQuality = level;
+            document.querySelectorAll('.quality-btn').forEach(btn => {
+                btn.classList.remove('bg-gold-500', 'text-dark-950', 'active', 'border-gold-500');
+                btn.classList.add('border-white/10', 'text-gray-300');
+            });
+            const activeBtn = document.getElementById('q-' + level);
+            activeBtn.classList.add('bg-gold-500', 'text-dark-950', 'active', 'border-gold-500');
+            activeBtn.classList.remove('border-white/10', 'text-gray-300');
+            calculateCost();
+        }
+
+        function calculateCost() {
+            const service = document.getElementById('calc-service').value;
+            const area = parseInt(document.getElementById('calc-area').value);
+            document.getElementById('calc-area-val').innerText = area + ' م²';
+
+            const rate = serviceRates[service];
+            const multiplier = qualityMultiplier[currentQuality];
+
+            let baseCost = area * rate.base * multiplier;
+            let minPrice = Math.round(baseCost * 0.9);
+            let maxPrice = Math.round(baseCost * 1.15);
+
+            let calculatedDays = Math.round((area / 100) * rate.daysPer100m);
+            if (calculatedDays < 5) calculatedDays = 5;
+
+            document.getElementById('calc-result-price').innerText = '$' + minPrice.toLocaleString() + ' - $' + maxPrice.toLocaleString();
+            document.getElementById('calc-result-time').innerText = calculatedDays + ' - ' + (calculatedDays + 7) + ' يوم عمل';
+        }
+
+        function sendCalcToWhatsApp() {
+            const serviceName = document.getElementById('calc-service').options[document.getElementById('calc-service').selectedIndex].text;
+            const area = document.getElementById('calc-area').value;
+            const priceText = document.getElementById('calc-result-price').innerText;
+
+            const message = `مرحباً شركة شرق المتوسط، قمت بحساب تقدير لترميم عقاري عبر الموقع:%0A` +
+                            `- الخدمة: ${serviceName}%0A` +
+                            `- المساحة: ${area} متر مربع%0A` +
+                            `- التكلفة التقديرية: ${priceText}%0A` +
+                            `أود حجز موعد معاينة ميدانية لمعاينة المكان فوراً.`;
+
+            window.open('https://wa.me/9610000000?text=' + message, '_blank');
+        }
+
+        function selectServiceInForm(serviceName) {
+            const formService = document.getElementById('form-service');
+            if (formService) {
+                formService.value = serviceName;
+            }
+        }
+
+        // Form Submit Handler
+        function handleFormSubmit(e) {
+            e.preventDefault();
+            const name = document.getElementById('form-name').value;
+            const phone = document.getElementById('form-phone').value;
+            const service = document.getElementById('form-service').value;
+            const notes = document.getElementById('form-notes').value;
+
+            document.getElementById('contact-form').classList.add('hidden');
+            document.getElementById('form-success').classList.remove('hidden');
+
+            // Send dynamic copy to whatsapp as fallback
+            const msg = `طلب معاينة موقعية جديد:%0A` +
+                        `- الاسم: ${name}%0A` +
+                        `- الهاتف: ${phone}%0A` +
+                        `- الخدمة: ${service}%0A` +
+                        `- ملاحظات: ${notes}`;
+
+            setTimeout(() => {
+                window.open('https://wa.me/9610000000?text=' + msg, '_blank');
+            }, 1000);
+        }
+
+        // Accordion FAQ Toggle
+        function toggleFaq(button) {
+            const answer = button.nextElementSibling;
+            const icon = button.querySelector('i');
+            
+            answer.classList.toggle('hidden');
+            icon.classList.toggle('rotate-180');
+        }
+
+        // Stats Counter Animation
+        let animatedCounters = false;
+        window.addEventListener('scroll', () => {
+            const counterSection = document.querySelector('.counter');
+            if (!counterSection) return;
+            const pos = counterSection.getBoundingClientRect().top;
+            if (pos < window.innerHeight && !animatedCounters) {
+                animatedCounters = true;
+                document.querySelectorAll('.counter').forEach(counter => {
+                    const target = +counter.getAttribute('data-target');
+                    let count = 0;
+                    const speed = target / 50;
+                    const update = () => {
+                        count += speed;
+                        if (count < target) {
+                            counter.innerText = Math.ceil(count) + (counter.innerText.includes('%') ? '%' : '+');
+                            setTimeout(update, 30);
+                        } else {
+                            counter.innerText = target + (counter.getAttribute('data-target') === '100' ? '%' : '+');
+                        }
+                    };
+                    update();
+                });
+            }
+        });
+
+        // Initialize Calculator
+        calculateCost();
+    </script>
+</body>
+</html>
+```
